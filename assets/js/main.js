@@ -18,6 +18,7 @@
   const plan = document.querySelector('#quote-plan');
   const kit = document.querySelector('#quote-kit');
   const customProposal = document.querySelector('#quote-custom');
+  const mapFrame = document.querySelector('.contact-map iframe');
   const whatsappLinks = document.querySelectorAll('[data-whatsapp]');
   const minUnits = Number(numberInput.min);
   const maxUnits = Number(numberInput.max);
@@ -200,6 +201,11 @@
 
   document.addEventListener('rumi:languagechange', (event) => {
     ({ language, dictionary: messages } = event.detail);
+    const mapUrl = new URL(mapFrame.src);
+    if (mapUrl.searchParams.get('hl') !== language) {
+      mapUrl.searchParams.set('hl', language);
+      mapFrame.src = mapUrl.href;
+    }
     const locale = language === 'en' ? 'en-US' : 'es-PE';
     const currencyOptions = { style: 'currency', currency: 'PEN', useGrouping: 'always' };
     moneyWithCents = new Intl.NumberFormat(locale, currencyOptions);
