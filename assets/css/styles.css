@@ -184,8 +184,8 @@ address { font-style: normal; }
 
 .main-nav.is-open { display: grid; }
 .main-nav > a { padding: 0.65rem 0; }
-.main-nav a, .footer-nav a { color: var(--graphite); font-weight: 700; text-decoration: none; }
-.main-nav a:hover, .footer-nav a:hover { color: var(--primary); text-decoration: underline; }
+.main-nav a { color: var(--graphite); font-weight: 700; text-decoration: none; }
+.main-nav a:hover { color: var(--primary); text-decoration: underline; }
 .mobile-account { display: flex; flex-wrap: wrap; gap: 0.5rem; padding-top: 0.55rem; }
 
 .hero {
@@ -296,7 +296,7 @@ h3 { font-size: clamp(1.15rem, 2vw, 1.4rem); font-weight: 800; letter-spacing: -
 .section-heading > p:not(.eyebrow) { max-width: 38rem; margin-top: 0.75rem; color: var(--muted); }
 
 .steps, .check-list { margin: 0; padding: 0; list-style: none; }
-.steps, .two-columns, .plan-grid, .quote-grid, .about-grid, .faq-grid, .contact-grid, .footer-grid { display: grid; gap: 1rem; }
+.steps, .two-columns, .plan-grid, .quote-grid, .about-grid, .faq-grid, .contact-grid { display: grid; gap: 1rem; }
 .step, .benefit-card, .plan-card, .quote-controls, .quote-result { padding: clamp(1.125rem, 3vw, 2rem); border: 1px solid var(--line); border-radius: var(--radius); background: var(--white); min-width: 0; }
 .step p { margin-top: 0.5rem; color: var(--muted); }
 
@@ -398,17 +398,13 @@ h3 { font-size: clamp(1.15rem, 2vw, 1.4rem); font-weight: 800; letter-spacing: -
 .contact-map { min-width: 0; overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius); background: var(--tint); }
 .contact-map iframe { display: block; width: 100%; height: clamp(15rem, 38vw, 20rem); border: 0; }
 
-.site-footer { padding-block: 2rem 5rem; border-top: 1px solid var(--line); background: var(--white); color: var(--muted); }
-.footer-grid { gap: 1.5rem; }
-.footer-brand p { margin-top: 0.75rem; }
-.footer-nav, .footer-contact { display: flex; flex-wrap: wrap; gap: 0.55rem 0.95rem; }
-.footer-contact { flex-direction: column; align-items: flex-start; }
-.footer-disclaimer { margin-top: 1.5rem; padding: 0.75rem 1rem; border-left: 3px solid var(--primary); background: var(--tint); font-size: 0.875rem; }
-.footer-bottom { display: flex; justify-content: space-between; gap: 0.65rem 1.5rem; flex-wrap: wrap; margin-top: 1.25rem; font-size: 0.875rem; }
-.footer-bottom small { font-size: inherit; }
-.footer-legal { display: flex; flex-wrap: wrap; gap: 0.5rem 0.85rem; }
-.footer-legal a { display: inline-flex; gap: 0.35rem; align-items: center; }
+.site-footer { padding-block: 1.75rem 3.75rem; border-top: 1px solid var(--line); background: var(--white); color: var(--muted); }
+.footer-content { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.85rem 2rem; }
+.footer-brand p { margin-top: 0.5rem; }
+.footer-legal { display: flex; flex-wrap: wrap; gap: 0.15rem 1rem; font-size: 0.875rem; }
+.footer-legal a { display: inline-flex; gap: 0.35rem; align-items: center; min-height: 1.75rem; }
 .footer-legal .icon { width: 1rem; height: 1rem; }
+.footer-copyright { display: block; margin-top: 1rem; padding-top: 0.85rem; border-top: 1px solid var(--line); font-size: 0.875rem; }
 
 .whatsapp-float {
   position: fixed;
@@ -454,7 +450,6 @@ h3 { font-size: clamp(1.15rem, 2vw, 1.4rem); font-weight: 800; letter-spacing: -
   .two-columns, .plan-grid, .quote-grid, .contact-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .included-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .about-grid, .faq-grid { grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: clamp(1.5rem, 5vw, 4rem); }
-  .footer-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr) minmax(0, 1fr); }
   .whatsapp-float { width: 3rem; height: 3rem; right: max(0.5rem, env(safe-area-inset-right)); }
 }
 
@@ -465,6 +460,7 @@ h3 { font-size: clamp(1.15rem, 2vw, 1.4rem); font-weight: 800; letter-spacing: -
 
 @media (min-width: 72rem) {
   :root { --header-height: 4.65rem; }
+  .site-footer { padding-bottom: 1.5rem; }
   .header-inner { gap: 0.75rem; }
   .main-nav, .main-nav.is-open {
     display: flex;
