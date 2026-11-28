@@ -332,7 +332,7 @@ h3 { font-size: clamp(1.15rem, 2vw, 1.4rem); font-weight: 800; letter-spacing: -
 .plan-title { display: flex; align-items: center; flex-wrap: wrap; gap: 0.55rem; }
 .plan-badge { border-radius: 2rem; background: var(--tint); color: var(--primary); padding: 0.25rem 0.55rem; font-size: 0.8125rem; font-weight: 800; }
 .plan-price { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0.4rem; }
-.plan-price strong { font-size: clamp(2.1rem, 5vw, 3.2rem); font-weight: 800; letter-spacing: -0.055em; line-height: 1.15; }
+.plan-price strong { font-size: clamp(2.1rem, 4vw, 3.2rem); font-weight: 800; letter-spacing: -0.055em; line-height: 1.15; }
 .plan-price span, .plan-detail { color: var(--muted); }
 .plan-featured .plan-price span, .plan-featured .plan-detail { color: var(--teal-mist); }
 .plan-saving { font-weight: 800; }
@@ -447,10 +447,14 @@ h3 { font-size: clamp(1.15rem, 2vw, 1.4rem); font-weight: 800; letter-spacing: -
 
 @media (min-width: 44rem) {
   .steps { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .two-columns, .plan-grid, .quote-grid, .contact-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .two-columns, .quote-grid, .contact-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .included-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .about-grid, .faq-grid { grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: clamp(1.5rem, 5vw, 4rem); }
   .whatsapp-float { width: 3rem; height: 3rem; right: max(0.5rem, env(safe-area-inset-right)); }
+}
+
+@media (min-width: 48rem) {
+  .plan-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 
 @media (min-width: 55rem) {
@@ -481,5 +485,11 @@ h3 { font-size: clamp(1.15rem, 2vw, 1.4rem); font-weight: 800; letter-spacing: -
 
 @media (prefers-reduced-motion: no-preference) {
   html { scroll-behavior: smooth; }
-  .button, .language-switch button, .whatsapp-float { transition: background-color 150ms ease, color 150ms ease; }
+  .button, .language-switch button, .whatsapp-float { transition: background-color 150ms ease, color 150ms ease, transform 180ms ease; }
+  .whatsapp-float .icon { transition: transform 180ms ease; }
+}
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .button:hover { transform: scale(1.02); }
+  .whatsapp-float:hover .icon { transform: scale(1.14); }
 }

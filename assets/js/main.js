@@ -37,6 +37,7 @@
   };
   const planSavings = document.querySelector('#plan-saving');
   const planPrices = {
+    free: document.querySelector('[data-price="free"]'),
     monthly: document.querySelector('[data-price="monthly"]'),
     annual: document.querySelector('[data-price="annual"]'),
   };
@@ -210,6 +211,7 @@
     const currencyOptions = { style: 'currency', currency: 'PEN', useGrouping: 'always' };
     moneyWithCents = new Intl.NumberFormat(locale, currencyOptions);
     moneyWithoutCents = new Intl.NumberFormat(locale, { ...currencyOptions, maximumFractionDigits: 0 });
+    planPrices.free.textContent = money(0, false);
     planPrices.monthly.textContent = money(monthlyPrice, false);
     planPrices.annual.textContent = money(annualPrice, false);
     planSavings.textContent = messages['plans.saving'].replace('{amount}', money(annualSavings, false));

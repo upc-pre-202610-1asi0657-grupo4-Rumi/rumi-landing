@@ -187,10 +187,16 @@
         <div class="container">
           <div class="section-heading">
             <p class="eyebrow" data-i18n="plans.eyebrow">Planes</p>
-            <h2 id="plans-title" data-i18n="plans.title">Elige cómo pagar el monitoreo.</h2>
-            <p data-i18n="plans.description">Elige entre pago mensual o anual por edificio. Todos los precios incluyen IGV.</p>
+            <h2 id="plans-title" data-i18n="plans.title">Elige tu plan.</h2>
+            <p data-i18n="plans.description">Los planes Mensual y Anual se contratan por edificio e incluyen IGV.</p>
           </div>
           <div class="plan-grid">
+            <article class="plan-card">
+              <h3 data-i18n="plans.free">Free</h3>
+              <p class="plan-price"><strong data-price="free">S/ 0</strong></p>
+              <!-- TODO: Link this button to the Angular registration page. -->
+              <button type="button" class="button button-outline" data-placeholder data-i18n="plans.chooseFree">Empieza gratis</button>
+            </article>
             <article class="plan-card">
               <h3 data-i18n="plans.monthly">Mensual</h3>
               <p class="plan-price"><strong data-price="monthly">S/ 199</strong> <span data-i18n="plans.perMonth">/ mes</span></p>
@@ -209,7 +215,7 @@
             </article>
           </div>
           <div class="included">
-            <h3 data-i18n="plans.includes">Ambos planes incluyen</h3>
+            <h3 data-i18n="plans.includes">Incluido en los planes Mensual y Anual</h3>
             <ul class="check-list included-list">
               <li data-i18n="plans.includeOne">Monitoreo 24/7 con hasta 10 sensores</li>
               <li data-i18n="plans.includeTwo">Alertas push, email y SMS de emergencia</li>
