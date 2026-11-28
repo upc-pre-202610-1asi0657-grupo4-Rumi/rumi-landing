@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title data-i18n="meta.title">Rumi | Monitoreo estructural sísmico</title>
+    <meta name="description" data-i18n-content="meta.description" content="Monitoreo estructural sísmico para edificios multifamiliares en Lima. Conoce cómo responde tu edificio y cotiza con Rumi.">
+    <meta name="theme-color" content="#124B4D">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Rumi">
+    <meta property="og:title" data-i18n-content="meta.title" content="Rumi | Monitoreo estructural sísmico">
+    <meta property="og:description" data-i18n-content="meta.description" content="Monitoreo estructural sísmico para edificios multifamiliares en Lima. Conoce cómo responde tu edificio y cotiza con Rumi.">
+    <meta property="og:locale" data-i18n-content="meta.locale" content="es_PE">
+    <link rel="icon" type="image/png" href="assets/img/rumi-isotipo.png">
+    <link rel="apple-touch-icon" href="assets/img/rumi-isotipo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <script src="assets/js/main.js" defer></script>
+    <script src="assets/js/i18n.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido" data-i18n="a11y.skip">Saltar al contenido</a>
+
+    <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <symbol id="icon-building" viewBox="0 0 24 24"><path d="M3 21h18M6 21V4l12-2v19M9 7h1m4-1h1m-6 5h1m4-1h1m-6 5h1m4-1h1m-4 7v-3h2v3"/></symbol>
+      <symbol id="icon-wave" viewBox="0 0 24 24"><path d="M2 12h4l3-7 4 14 3-7h6"/></symbol>
+      <symbol id="icon-bell" viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></symbol>
+      <symbol id="icon-people" viewBox="0 0 24 24"><circle cx="9" cy="7" r="3"/><path d="M2 20v-2a4 4 0 0 1 4-4h6a4 4 0 0 1 4 4v2m6 0v-2a4 4 0 0 0-3-4m-3-10a3 3 0 0 1 0 6"/></symbol>
+      <symbol id="icon-chart" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="m7 14 4-4 3 2 3-4M7 17h10"/></symbol>
+      <symbol id="icon-phone" viewBox="0 0 24 24"><path d="M22 16.9v2.9a2 2 0 0 1-2.2 2 18 18 0 0 1-7.8-2.8 17.9 17.9 0 0 1-5.5-5.5 18 18 0 0 1-2.8-7.8A2 2 0 0 1 5.7 3h2.9a2 2 0 0 1 2 1.7l.5 3a2 2 0 0 1-.6 2.1l-1.2 1.2a14 14 0 0 0 4.9 4.9l1.2-1.2a2 2 0 0 1 2.1-.6l3 .5a2 2 0 0 1 1.5 2.3z"/></symbol>
+      <symbol id="icon-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 11-8 11s-8-5-8-11a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+      <symbol id="icon-book" viewBox="0 0 24 24"><path d="M12 6C9 3 5 3 2 4v15c3-1 7-1 10 2 3-3 7-3 10-2V4c-3-1-7-1-10 2Zm0 0v15"/></symbol>
+      <symbol id="icon-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+      <symbol id="icon-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+      <symbol id="icon-whatsapp" viewBox="0 0 24 24"><path d="M3.2 20.8 4.5 16a9 9 0 1 1 3.5 3.5z"/><path d="M10 8.2c-.3-.7-.5-.7-1-.7-.7 0-1.3.7-1.3 1.5 0 2.3 2.7 5.2 5.3 6.2 1.8.7 3.1.1 3.3-1.1.1-.3 0-.4-.3-.6l-2-.9c-.3-.2-.5-.1-.7.2l-.6.7c-.2.2-.4.2-.7 0a7 7 0 0 1-2.3-2c-.2-.3-.2-.5 0-.7l.5-.6c.1-.2.2-.4 0-.7z"/></symbol>
+    </svg>
+
+    <header class="site-header" id="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#inicio" data-i18n-aria-label="a11y.home" aria-label="Rumi, inicio">
+          <img src="assets/img/rumi-logo.png" width="2508" height="627" data-i18n-alt="a11y.logo" alt="Rumi">
+        </a>
+        <nav class="main-nav" id="main-nav" data-i18n-aria-label="a11y.mainNav" aria-label="Navegación principal">
+          <a href="#inicio" data-i18n="nav.home">Inicio</a>
+          <a href="#como-funciona" data-i18n="nav.how">Cómo funciona</a>
+          <a href="#beneficios" data-i18n="nav.benefits">Beneficios</a>
+          <a href="#planes" data-i18n="nav.plans">Planes</a>
+          <a href="#cotizador" data-i18n="nav.quote">Cotizador</a>
+          <a href="#nosotros" data-i18n="nav.about">Nosotros</a>
+          <a href="#contacto" data-i18n="nav.contact">Contacto</a>
+          <div class="mobile-account">
+            <!-- TODO: Connect these actions to the Angular app. -->
+            <button type="button" class="button button-outline" data-placeholder data-i18n="nav.login">Iniciar sesión</button>
+            <button type="button" class="button button-primary" data-placeholder data-i18n="nav.register">Registrarse</button>
+          </div>
+        </nav>
+        <div class="header-actions">
+          <div class="language-switch" role="group" data-i18n-aria-label="a11y.language" aria-label="Idioma">
+            <button type="button" data-language="es" lang="es" aria-pressed="true" data-i18n="a11y.es" data-i18n-aria-label="a11y.spanish" aria-label="Español">ES</button>
+            <button type="button" data-language="en" lang="en" aria-pressed="false" data-i18n="a11y.en" data-i18n-aria-label="a11y.english" aria-label="Inglés">EN</button>
+          </div>
+          <div class="desktop-account">
+            <!-- TODO: Connect these actions to the Angular app. -->
+            <button type="button" class="button button-plain" data-placeholder data-i18n="nav.login">Iniciar sesión</button>
+            <button type="button" class="button button-primary" data-placeholder data-i18n="nav.register">Registrarse</button>
+          </div>
+          <button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false" data-i18n-aria-label="a11y.menuOpen" aria-label="Abrir menú">
+            <svg class="icon icon-menu-open" aria-hidden="true"><use href="#icon-menu"/></svg>
+            <svg class="icon icon-menu-close" aria-hidden="true"><use href="#icon-close"/></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="contenido" tabindex="-1">
+      <section class="hero" id="inicio" aria-labelledby="hero-title">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow hero-kicker" data-i18n="hero.eyebrow">Monitoreo estructural sísmico</p>
+            <h1 id="hero-title"><span data-i18n="hero.titleLead">Conoce cómo responde</span> <span data-i18n="hero.titleAccent">tu edificio.</span></h1>
+            <p class="hero-description" data-i18n="hero.description">Rumi monitorea tu edificio multifamiliar en Lima para ayudarte a planificar el mantenimiento y tomar decisiones informadas después de un sismo.</p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#cotizador" data-i18n="hero.quote">Cotiza tu edificio</a>
+              <a class="button button-outline" href="https://wa.me/51942993152?text=Hola%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n%20sobre%20Rumi" data-whatsapp="general">
+                <svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"/></svg>
+                <span data-i18n="hero.contact">Habla con nosotros</span>
+              </a>
+            </div>
+          </div>
+          <figure class="monitor-figure">
+            <div class="monitor-header">
+              <div class="monitor-heading">
+                <svg class="icon" aria-hidden="true"><use href="#icon-wave"/></svg>
+                <span data-i18n="visual.title">Monitoreo del edificio</span>
+              </div>
+              <span class="monitor-tag" data-i18n="visual.tag">Esquema ilustrativo</span>
+            </div>
+            <div class="monitor-body">
+              <svg class="building-diagram" viewBox="0 0 360 310" aria-hidden="true">
+                <defs>
+                  <pattern id="monitor-grid" width="21" height="21" patternUnits="userSpaceOnUse"><path d="M21 0H0v21"/></pattern>
+                  <linearGradient id="building-face" x1="0" x2="0" y1="0" y2="1"><stop class="face-highlight"/><stop offset="1" class="face-shadow"/></linearGradient>
+                  <linearGradient id="building-side" x1="0" x2="1" y1="0" y2="1"><stop class="side-highlight"/><stop offset="1" class="side-shadow"/></linearGradient>
+                </defs>
+                <rect width="360" height="310" fill="url(#monitor-grid)"/>
+                <path class="diagram-floor" d="m35 252 128-50 155 32-127 56zM64 263l127-50m-91 63 126-55m-87 67 126-56m-183 2 151 38m-120-53 154 37"/>
+                <path class="diagram-face" d="m99 222 104 25V70L99 48z"/>
+                <path class="diagram-side" d="m203 247 61-41V32l-61 38z"/>
+                <path class="diagram-roof" d="m99 48 61-35 104 19-61 38z"/>
+                <path class="diagram-lines" d="m99 78 104 24 61-38M99 110l104 24 61-39M99 142l104 24 61-39M99 174l104 24 61-40M99 206l104 25 61-42M127 55v174m47-162v173m56-188v177"/>
+                <path class="diagram-leaders" d="m231 55 41 7h88M231 135l41 7h88m-129 73 41 7h88"/>
+                <g class="sensor-halos"><circle cx="231" cy="55" r="11"/><circle cx="231" cy="135" r="11"/><circle cx="231" cy="215" r="11"/></g>
+                <g class="sensor-points"><circle cx="231" cy="55" r="4.5"/><circle cx="231" cy="135" r="4.5"/><circle cx="231" cy="215" r="4.5"/></g>
+              </svg>
+              <div class="monitor-labels">
+                <span data-i18n="visual.roof">Azotea</span>
+                <span data-i18n="visual.middle">Piso medio</span>
+                <span data-i18n="visual.base">Base</span>
+              </div>
+            </div>
+            <figcaption class="monitor-caption">
+              <span data-i18n="visual.measure">Aceleración · Deriva · Frecuencia · Inclinación</span>
+              <svg viewBox="0 0 110 25" aria-hidden="true"><path d="M1 15h17l5-3 6 5 7-7 5 5h9l7-10 6 17 6-13 6 6h34"/></svg>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section" id="como-funciona" aria-labelledby="how-title">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow" data-i18n="how.eyebrow">Cómo funciona</p>
+            <h2 id="how-title" data-i18n="how.title">Del sensor a una decisión informada.</h2>
+          </div>
+          <ol class="steps">
+            <li class="step">
+              <span class="icon-square"><svg class="icon" aria-hidden="true"><use href="#icon-building"/></svg></span>
+              <h3 data-i18n="how.installTitle">Instalamos los sensores</h3>
+              <p data-i18n="how.installBody">Colocamos tres nodos en la base, el piso medio y la azotea. Miden aceleración, deriva entre pisos, frecuencia natural e inclinación.</p>
+            </li>
+            <li class="step">
+              <span class="icon-square"><svg class="icon" aria-hidden="true"><use href="#icon-wave"/></svg></span>
+              <h3 data-i18n="how.baselineTitle">Conocemos tu edificio</h3>
+              <p data-i18n="how.baselineBody">Rumi aprende su línea base y sigue las tendencias para ayudar al administrador a anticipar el mantenimiento.</p>
+            </li>
+            <li class="step">
+              <span class="icon-square"><svg class="icon" aria-hidden="true"><use href="#icon-bell"/></svg></span>
+              <h3 data-i18n="how.alertTitle">Te avisamos y te guiamos</h3>
+              <p data-i18n="how.alertBody">Tras un sismo, Rumi cruza las mediciones con el reporte del Instituto Geofísico del Perú (IGP) y, si detecta cambios, avisa al administrador y a los residentes en segundos.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section section-tint" id="beneficios" aria-labelledby="benefits-title">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow" data-i18n="benefits.eyebrow">Beneficios</p>
+            <h2 id="benefits-title" data-i18n="benefits.title">Información para toda la comunidad.</h2>
+          </div>
+          <div class="two-columns">
+            <article class="benefit-card">
+              <span class="icon-square"><svg class="icon" aria-hidden="true"><use href="#icon-chart"/></svg></span>
+              <h3 data-i18n="benefits.adminTitle">Para administradores</h3>
+              <ul class="check-list">
+                <li data-i18n="benefits.adminOne">Consulta las mediciones del edificio desde el dashboard.</li>
+                <li data-i18n="benefits.adminTwo">Identifica tendencias para planificar el mantenimiento preventivo.</li>
+                <li data-i18n="benefits.adminThree">Gestiona alertas, inspecciones y mantenimiento en un solo lugar.</li>
+              </ul>
+            </article>
+            <article class="benefit-card">
+              <span class="icon-square"><svg class="icon" aria-hidden="true"><use href="#icon-people"/></svg></span>
+              <h3 data-i18n="benefits.residentsTitle">Para residentes</h3>
+              <ul class="check-list">
+                <li data-i18n="benefits.residentsOne">Recibe alertas y consulta los sismos recientes reportados por el IGP.</li>
+                <li data-i18n="benefits.residentsTwo">Sigue el checklist post-sismo y consulta el plan de evacuación.</li>
+                <li data-i18n="benefits.residentsThree">Accede al portal tanto si eres propietario como inquilino.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="planes" aria-labelledby="plans-title">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow" data-i18n="plans.eyebrow">Planes</p>
+            <h2 id="plans-title" data-i18n="plans.title">Elige cómo pagar el monitoreo.</h2>
+            <p data-i18n="plans.description">Elige entre pago mensual o anual por edificio. Todos los precios incluyen IGV.</p>
+          </div>
+          <div class="plan-grid">
+            <article class="plan-card">
+              <h3 data-i18n="plans.monthly">Mensual</h3>
+              <p class="plan-price"><strong data-price="monthly">S/ 199</strong> <span data-i18n="plans.perMonth">/ mes</span></p>
+              <p class="plan-detail" data-i18n="plans.monthlyDetail">Pago mes a mes. La instalación se cotiza según el edificio.</p>
+              <a class="button button-outline" href="https://wa.me/51942993152" data-whatsapp="monthly" data-i18n="plans.chooseMonthly">Consultar plan mensual</a>
+            </article>
+            <article class="plan-card plan-featured">
+              <div class="plan-title">
+                <h3 data-i18n="plans.annual">Anual</h3>
+                <span class="plan-badge" data-i18n="plans.badge">Más conveniente</span>
+              </div>
+              <p class="plan-price"><strong data-price="annual">S/ 1 990</strong> <span data-i18n="plans.perYear">/ año</span></p>
+              <p class="plan-saving" id="plan-saving" data-i18n="plans.saving">Ahorras S/ 398 (equivale a 2 meses gratis)</p>
+              <p class="plan-detail" data-i18n="plans.annualDetail">Instalación gratis (permanencia mínima de 24 meses).</p>
+              <a class="button button-on-dark" href="https://wa.me/51942993152" data-whatsapp="annual" data-i18n="plans.chooseAnnual">Consultar plan anual</a>
+            </article>
+          </div>
+          <div class="included">
+            <h3 data-i18n="plans.includes">Ambos planes incluyen</h3>
+            <ul class="check-list included-list">
+              <li data-i18n="plans.includeOne">Monitoreo 24/7 con hasta 10 sensores</li>
+              <li data-i18n="plans.includeTwo">Alertas push, email y SMS de emergencia</li>
+              <li data-i18n="plans.includeThree">Dashboard del administrador y portal de residentes</li>
+              <li data-i18n="plans.includeFour">Sismos recientes reportados por el IGP</li>
+              <li data-i18n="plans.includeFive">Checklist post-sismo y plan de evacuación</li>
+              <li data-i18n="plans.includeSix">Inspecciones, mantenimiento y soporte</li>
+            </ul>
+          </div>
+          <p class="note" data-i18n="plans.note">El kit de sensores (3 nodos + gateway) se adquiere aparte. Precios referenciales.</p>
+        </div>
+      </section>
+
+      <section class="section section-tint" id="cotizador" aria-labelledby="quote-title">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow" data-i18n="quote.eyebrow">Cotizador</p>
+            <h2 id="quote-title" data-i18n="quote.title">Estima el costo para tu edificio.</h2>
+            <p data-i18n="quote.description">Compara los planes y calcula cuánto pagaría cada departamento.</p>
+          </div>
+          <div class="quote-grid">
+            <div class="quote-controls">
+              <div class="quote-label">
+                <label for="unit-number" data-i18n="quote.units">Número de departamentos</label>
+                <input id="unit-number" type="number" inputmode="numeric" min="4" max="150" step="1" value="40" aria-describedby="unit-error">
+              </div>
+              <input id="unit-slider" type="range" min="4" max="150" step="1" value="40" data-i18n-aria-label="quote.units" aria-label="Número de departamentos">
+              <div class="range-limits" aria-hidden="true"><span>4</span><span>150</span></div>
+              <p class="input-error" id="unit-error" data-i18n="quote.invalid" hidden>Ingresa un número entero entre 4 y 150.</p>
+              <p class="quote-custom" id="quote-custom" hidden>
+                <span data-i18n="quote.largeBuilding">Para edificios grandes te preparamos una propuesta a medida.</span>
+                <a href="https://wa.me/51942993152" data-whatsapp="quote" data-i18n="quote.largeLink">Escríbenos por WhatsApp</a>
+              </p>
+              <div class="quote-field">
+                <label for="quote-plan" data-i18n="quote.plan">Plan de monitoreo</label>
+                <select id="quote-plan">
+                  <option value="monthly" data-i18n="plans.monthly">Mensual</option>
+                  <option value="annual" data-i18n="plans.annual" selected>Anual</option>
+                </select>
+              </div>
+              <label class="kit-option">
+                <input id="quote-kit" type="checkbox">
+                <span data-i18n="quote.includeKit">Incluir kit de sensores</span>
+              </label>
+              <p class="note" data-i18n="quote.legal">Precios referenciales en soles, IGV incluido. No constituyen una oferta vinculante; la cotización final depende de la evaluación del edificio.</p>
+            </div>
+            <div class="quote-result">
+              <div class="result-summary" aria-live="polite" aria-atomic="true">
+                <div class="result-price" id="result-unit">≈ S/ 4,15</div>
+                <p data-i18n="quote.unitMonthly">al mes por departamento</p>
+              </div>
+              <dl class="result-breakdown">
+                <div><dt data-i18n="quote.buildingMonthly">Costo mensual del edificio</dt><dd id="result-month">S/ 165,83</dd></div>
+                <div><dt data-i18n="quote.buildingAnnual">Costo anual del edificio</dt><dd id="result-year">S/ 1 990</dd></div>
+                <div><dt data-i18n="quote.installation">Instalación</dt><dd id="result-install" data-i18n="quote.free">Gratis</dd></div>
+                <div id="result-saving-row"><dt data-i18n="quote.saving">Ahorro frente al plan mensual</dt><dd id="result-saving">S/ 398</dd></div>
+                <div id="result-kit-row" hidden><dt data-i18n="quote.kitCost">Kit de sensores (pago único)</dt><dd id="result-kit"></dd></div>
+                <div id="result-kit-unit-row" hidden><dt data-i18n="quote.kitUnit">Kit por departamento</dt><dd id="result-kit-unit"></dd></div>
+              </dl>
+              <p class="result-note" id="result-install-note" data-i18n="quote.commitment">Instalación gratis con permanencia mínima de 24 meses.</p>
+              <a class="button button-primary" href="https://wa.me/51942993152" data-whatsapp="quote">
+                <svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"/></svg>
+                <span data-i18n="quote.request">Solicitar cotización formal</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="nosotros" aria-labelledby="about-title">
+        <div class="container about-grid">
+          <div class="section-heading">
+            <p class="eyebrow" data-i18n="about.eyebrow">Nosotros</p>
+            <h2 id="about-title" data-i18n="about.title">Tecnología peruana para edificios peruanos.</h2>
+            <p data-i18n="about.description">En Kuntur Labs creamos Rumi para que las comunidades conozcan cómo se comportan sus edificios y cuenten con datos para cuidarlos.</p>
+          </div>
+          <dl class="about-details">
+            <div><dt data-i18n="about.missionTitle">Misión</dt><dd data-i18n="about.missionBody">Acercar el monitoreo estructural a edificios multifamiliares en el Perú.</dd></div>
+            <div><dt data-i18n="about.visionTitle">Visión</dt><dd data-i18n="about.visionBody">Que más comunidades puedan incorporar la prevención en el cuidado de sus edificios.</dd></div>
+            <div><dt data-i18n="about.valuesTitle">Valores</dt><dd data-i18n="about.valuesBody">Estabilidad, confianza y precisión.</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="section section-tint" id="preguntas" aria-labelledby="faq-title">
+        <div class="container faq-grid">
+          <div class="section-heading">
+            <h2 id="faq-title" data-i18n="faq.title">Preguntas frecuentes.</h2>
+          </div>
+          <div class="faq-list">
+            <details>
+              <summary data-i18n="faq.alertQuestion">¿Rumi es una alerta oficial?</summary>
+              <p data-i18n="disclaimer">Rumi no es un sistema oficial de alerta temprana; complementa al SASPe y a las autoridades. No reemplaza la evaluación de un ingeniero estructural.</p>
+            </details>
+            <details>
+              <summary data-i18n="faq.kitQuestion">¿Quién paga el kit?</summary>
+              <p data-i18n="faq.kitAnswer">El kit se adquiere aparte del plan de monitoreo. El administrador puede solicitar una cotización y acordar con su comunidad cómo financiarlo.</p>
+            </details>
+            <details>
+              <summary data-i18n="faq.internetQuestion">¿Qué pasa si se cae internet?</summary>
+              <p data-i18n="faq.internetAnswer">Una interrupción de internet puede afectar la transmisión de mediciones y la entrega de avisos. Consulta con nosotros las condiciones de conectividad para tu edificio.</p>
+            </details>
+            <details>
+              <summary data-i18n="faq.engineerQuestion">¿Rumi reemplaza a un ingeniero?</summary>
+              <p data-i18n="faq.engineerAnswer">No. Las mediciones ayudan a reconocer cambios y pueden servir de referencia para una evaluación profesional de la estructura.</p>
+            </details>
+            <details>
+              <summary data-i18n="faq.dataQuestion">¿Mis datos están protegidos?</summary>
+              <p data-i18n="faq.dataAnswer">Consulta a Kuntur Labs sobre qué datos se recopilan, cómo se usan y quién puede acceder a ellos antes de contratar el servicio.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="contacto" aria-labelledby="contact-title">
+        <div class="container contact-grid">
+          <div>
+            <div class="section-heading">
+              <p class="eyebrow" data-i18n="contact.eyebrow">Contacto</p>
+              <h2 id="contact-title" data-i18n="contact.title">Hablemos de tu edificio.</h2>
+              <p data-i18n="contact.description">Cuéntanos dónde está tu edificio y te ayudamos a cotizar el monitoreo.</p>
+            </div>
+            <address class="contact-details">
+              <a href="tel:+51942993152"><svg class="icon" aria-hidden="true"><use href="#icon-phone"/></svg> <span data-i18n="contact.phone">+51 942 993 152</span></a>
+              <p><svg class="icon" aria-hidden="true"><use href="#icon-pin"/></svg> <span data-i18n="contact.address">Av. Rafael Escardó 529, San Miguel 15087, Lima, Perú</span></p>
+            </address>
+            <a class="button button-primary" href="https://wa.me/51942993152" data-whatsapp="general">
+              <svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"/></svg>
+              <span data-i18n="contact.whatsapp">Escríbenos por WhatsApp</span>
+            </a>
+          </div>
+          <div class="contact-map">
+            <iframe title="Mapa de la oficina de Rumi en San Miguel, Lima" data-i18n-title="contact.map" width="540" height="320" src="https://maps.google.com/maps?q=Av.%20Rafael%20Escard%C3%B3%20529%2C%20San%20Miguel%2015087%2C%20Lima%2C%20Per%C3%BA&output=embed" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <a class="whatsapp-float" href="https://wa.me/51942993152" data-whatsapp="general" data-i18n-aria-label="a11y.whatsapp" aria-label="Contactar a Rumi por WhatsApp">
+      <svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"/></svg>
+    </a>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a class="brand" href="#inicio" data-i18n-aria-label="a11y.home" aria-label="Rumi, inicio">
+              <img src="assets/img/rumi-logo.png" width="2508" height="627" data-i18n-alt="a11y.logo" alt="Rumi" loading="lazy">
+            </a>
+            <p data-i18n="footer.brand">Monitoreo estructural sísmico de Kuntur Labs.</p>
+          </div>
+          <nav class="footer-nav" data-i18n-aria-label="a11y.footerNav" aria-label="Navegación del pie de página">
+            <a href="#inicio" data-i18n="nav.home">Inicio</a>
+            <a href="#como-funciona" data-i18n="nav.how">Cómo funciona</a>
+            <a href="#beneficios" data-i18n="nav.benefits">Beneficios</a>
+            <a href="#planes" data-i18n="nav.plans">Planes</a>
+            <a href="#cotizador" data-i18n="nav.quote">Cotizador</a>
+            <a href="#nosotros" data-i18n="nav.about">Nosotros</a>
+            <a href="#contacto" data-i18n="nav.contact">Contacto</a>
+          </nav>
+          <address class="footer-contact">
+            <a href="tel:+51942993152" data-i18n="contact.phone">+51 942 993 152</a>
+            <span data-i18n="contact.address">Av. Rafael Escardó 529, San Miguel 15087, Lima, Perú</span>
+            <a href="https://wa.me/51942993152" data-i18n="footer.whatsapp" data-whatsapp="general">WhatsApp</a>
+          </address>
+        </div>
+        <p class="footer-disclaimer" data-i18n="disclaimer">Rumi no es un sistema oficial de alerta temprana; complementa al SASPe y a las autoridades. No reemplaza la evaluación de un ingeniero estructural.</p>
+        <div class="footer-bottom">
+          <small data-i18n="footer.copyright">© 2026 Rumi · Kuntur Labs. Todos los derechos reservados.</small>
+          <!-- TODO: Replace placeholders with the approved legal pages. -->
+          <div class="footer-legal">
+            <a href="#aviso" data-placeholder data-i18n="footer.privacy">Política de privacidad</a>
+            <a href="#aviso" data-placeholder data-i18n="footer.terms">Términos y condiciones</a>
+            <a href="#aviso" data-placeholder><svg class="icon" aria-hidden="true"><use href="#icon-book"/></svg> <span data-i18n="footer.complaints">Libro de Reclamaciones</span></a>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <div class="toast" id="aviso" role="status" aria-atomic="true"></div>
+  </body>
+</html>
