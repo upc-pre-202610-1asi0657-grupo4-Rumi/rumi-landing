@@ -51,9 +51,8 @@
           <a href="#nosotros" data-i18n="nav.about">Nosotros</a>
           <a href="#contacto" data-i18n="nav.contact">Contacto</a>
           <div class="mobile-account">
-            <!-- TODO: Connect these actions to the Angular app. -->
-            <button type="button" class="button button-outline" data-placeholder data-i18n="nav.login">Iniciar sesión</button>
-            <button type="button" class="button button-primary" data-placeholder data-i18n="nav.register">Registrarse</button>
+            <button type="button" class="button button-outline" data-app-path="/login" data-i18n="nav.login">Iniciar sesión</button>
+            <button type="button" class="button button-primary" data-app-path="/register" data-i18n="nav.register">Registrarse</button>
           </div>
         </nav>
         <div class="header-actions">
@@ -62,9 +61,8 @@
             <button type="button" data-language="en" lang="en" aria-pressed="false" data-i18n="a11y.en" data-i18n-aria-label="a11y.english" aria-label="Inglés">EN</button>
           </div>
           <div class="desktop-account">
-            <!-- TODO: Connect these actions to the Angular app. -->
-            <button type="button" class="button button-plain" data-placeholder data-i18n="nav.login">Iniciar sesión</button>
-            <button type="button" class="button button-primary" data-placeholder data-i18n="nav.register">Registrarse</button>
+            <button type="button" class="button button-plain" data-app-path="/login" data-i18n="nav.login">Iniciar sesión</button>
+            <button type="button" class="button button-primary" data-app-path="/register" data-i18n="nav.register">Registrarse</button>
           </div>
           <button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false" data-i18n-aria-label="a11y.menuOpen" aria-label="Abrir menú">
             <svg class="icon icon-menu-open" aria-hidden="true"><use href="#icon-menu"/></svg>
@@ -194,14 +192,13 @@
             <article class="plan-card">
               <h3 data-i18n="plans.free">Free</h3>
               <p class="plan-price"><strong data-price="free">S/ 0</strong></p>
-              <!-- TODO: Link this button to the Angular registration page. -->
-              <button type="button" class="button button-outline" data-placeholder data-i18n="plans.chooseFree">Empieza gratis</button>
+              <button type="button" class="button button-outline" data-app-path="/register" data-i18n="plans.chooseFree">Empieza gratis</button>
             </article>
             <article class="plan-card">
               <h3 data-i18n="plans.monthly">Mensual</h3>
               <p class="plan-price"><strong data-price="monthly">S/ 199</strong> <span data-i18n="plans.perMonth">/ mes</span></p>
               <p class="plan-detail" data-i18n="plans.monthlyDetail">Pago mes a mes. La instalación se cotiza según el edificio.</p>
-              <a class="button button-outline" href="https://wa.me/51942993152" data-whatsapp="monthly" data-i18n="plans.chooseMonthly">Consultar plan mensual</a>
+              <a class="button button-outline" data-app-path="/register" data-i18n="plans.chooseMonthly">Consultar plan mensual</a>
             </article>
             <article class="plan-card plan-featured">
               <div class="plan-title">
@@ -211,7 +208,7 @@
               <p class="plan-price"><strong data-price="annual">S/ 1 990</strong> <span data-i18n="plans.perYear">/ año</span></p>
               <p class="plan-saving" id="plan-saving" data-i18n="plans.saving">Ahorras S/ 398 (equivale a 2 meses gratis)</p>
               <p class="plan-detail" data-i18n="plans.annualDetail">Instalación gratis (permanencia mínima de 24 meses).</p>
-              <a class="button button-on-dark" href="https://wa.me/51942993152" data-whatsapp="annual" data-i18n="plans.chooseAnnual">Consultar plan anual</a>
+              <a class="button button-on-dark" data-app-path="/register" data-i18n="plans.chooseAnnual">Consultar plan anual</a>
             </article>
           </div>
           <div class="included">

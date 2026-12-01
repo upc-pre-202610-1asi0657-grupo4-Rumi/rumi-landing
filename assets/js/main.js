@@ -8,6 +8,7 @@
   const kitMinimum = 3894;
   const kitMaximum = 4720;
   const whatsappBase = 'https://wa.me/51942993152?text=';
+  const appBaseUrl = 'https://api-44-218-72-244.sslip.io';
 
   const nav = document.querySelector('#main-nav');
   const menuButton = document.querySelector('.menu-toggle');
@@ -189,6 +190,18 @@
   });
   matchMedia('(min-width: 72rem)').addEventListener('change', ({ matches }) => {
     if (matches && menuIsOpen()) setMenu(false);
+  });
+
+  document.querySelectorAll('[data-app-path]').forEach((action) => {
+    const destination = new URL(action.dataset.appPath, appBaseUrl).href;
+    if (action instanceof HTMLAnchorElement) {
+      action.href = destination;
+    } else {
+      action.addEventListener('click', () => {
+        if (menuIsOpen()) setMenu(false);
+        window.location.assign(destination);
+      });
+    }
   });
 
   document.querySelectorAll('[data-placeholder]').forEach((placeholder) => {
